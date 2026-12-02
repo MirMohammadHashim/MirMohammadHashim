@@ -1,7 +1,7 @@
 <h1 align="center">Mir Mohammad Hashim</h1>
 
 <p align="center">
-  <b>Junior Cloud Engineer</b> · AWS · Linux · Docker · Terraform<br>
+  <b>Btech CSE Graduate</b> · AWS · Linux · Docker · Terraform<br>
   I build cloud projects that are secure, cost-aware and well documented,<br>
   and I write down the trade-offs and the mistakes along the way.
 </p>
