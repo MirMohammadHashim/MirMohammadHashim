@@ -51,7 +51,9 @@ I care about **security**, keeping **cloud costs** under control, and **clear do
 
 ## 🚀 Projects
 
-### 🏦 Credit Book: [view repository](https://github.com/MirMohammadHashim/credit-book)
+### 🏦 Credit Book
+
+[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/MirMohammadHashim/credit-book)
 
 A **three-tier web app on AWS** (a digital *udhaar khata* for shopkeepers), built by hand to practise real cloud engineering.
 
@@ -61,18 +63,7 @@ A **three-tier web app on AWS** (a digital *udhaar khata* for shopkeepers), buil
 |---|---|
 | **Network** | **VPC** with public and private subnets. **MySQL on RDS** has no public access and is reachable only from the backend's security group |
 | **Security** | **No SSH** (Session Manager), secrets in **Parameter Store**, **least-privilege IAM** role, bcrypt passwords, parameterised SQL |
-| **Operations** | **Dockerised** Flask API on **EC2**, **CloudWatch** logs and an alarm with email alerts, **cost-aware** design (about $0.035/hour) |
-| **Documentation** | Architecture diagram, security notes, cost breakdown, deployment guide and a real troubleshooting log |
-
-### 🧱 Infrastructure as code with Terraform
-
-| Project | What it shows |
-|---|---|
-| **[Serverless Credit Ledger API](https://github.com/MirMohammadHashim/terraform-aws-credit-ledger)** | **API Gateway**, Python **Lambda** and **DynamoDB**, with **remote state in S3**. **GitHub Actions** checks the code on every push, and a manual deploy workflow logs in to AWS with **OIDC**, so **no access keys are stored** |
-| **[Serverless Resume Website](https://github.com/MirMohammadHashim/cloud-resume-terraform)** ([live site](https://d1kug8wsb5v8mn.cloudfront.net)) | **Private S3 bucket** served through **CloudFront** (Origin Access Control), plus a **visitor counter** on API Gateway, Lambda and DynamoDB. **All Terraform**, with a **CI check** on every push |
-
----
-
+| **Operations** | **Dockerised**
 ## 💼 Experience
 
 **Cloud Support Engineer Intern**, Bearstack, Srinagar (Dec 2025 to May 2026)
