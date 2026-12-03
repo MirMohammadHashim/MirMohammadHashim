@@ -142,7 +142,7 @@ sequenceDiagram
 
 | Certification | Issuer | Issued |
 |---|---|---|
-| **AWS Certified Solutions Architect - Associate** | Amazon Web Services (AWS) | December |
+| **AWS Certified Solutions Architect - Associate** | Amazon Web Services (AWS) | December 2026 |
 | **AWS Certified Cloud Practitioner** | Amazon Web Services (AWS) | Aug 2026 |
 | **AWS Certified AI Practitioner** | Amazon Web Services (AWS) | Jun 2026 |
 
