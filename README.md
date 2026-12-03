@@ -63,7 +63,48 @@ A **three-tier web app on AWS** (a digital *udhaar khata* for shopkeepers), buil
 |---|---|
 | **Network** | **VPC** with public and private subnets. **MySQL on RDS** has no public access and is reachable only from the backend's security group |
 | **Security** | **No SSH** (Session Manager), secrets in **Parameter Store**, **least-privilege IAM** role, bcrypt passwords, parameterised SQL |
-| **Operations** | **Dockerised**
+| **Operations** | **Dockerised** Flask API on **EC2**, **CloudWatch** logs and an alarm with email alerts, **cost-aware** design (about $0.035/hour) |
+| **Documentation** | Architecture diagram, security notes, cost breakdown, deployment guide and a real troubleshooting log |
+
+---
+
+### ⚡ Serverless Credit Ledger API (Terraform)
+
+[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/MirMohammadHashim/terraform-aws-credit-ledger)
+
+A **serverless API** built entirely with **Terraform**: **API Gateway**, Python **Lambda** and **DynamoDB**, with **remote state in S3**. **GitHub Actions** checks the code on every push, and a manual deploy workflow logs in to AWS with **OIDC**, so **no access keys are stored**.
+
+```mermaid
+flowchart LR
+  C[Client] --> A[API Gateway]
+  A --> L[Lambda Python]
+  L --> D[(DynamoDB)]
+  G[GitHub Actions] -->|OIDC, no keys| R[IAM role]
+  R --> T[Terraform]
+  T -->|builds| A
+  T -->|state| S[(S3 state bucket)]
+```
+
+---
+
+### 🌐 Serverless Resume Website (Terraform)
+
+[![View Repository](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/MirMohammadHashim/cloud-resume-terraform)
+[![Live Site](https://img.shields.io/badge/Live-Resume%20Website-2ea44f?style=for-the-badge)](https://d1kug8wsb5v8mn.cloudfront.net)
+
+My resume as a website: a **private S3 bucket** served through **CloudFront** (Origin Access Control), plus a **visitor counter** on API Gateway, Lambda and DynamoDB. **All Terraform**, with a **CI check** on every push.
+
+```mermaid
+flowchart LR
+  V[Visitor] --> CF[CloudFront]
+  CF --> S3[(S3 private bucket)]
+  V --> API[API Gateway]
+  API --> L[Lambda Python]
+  L --> D[(DynamoDB counter)]
+```
+
+---
+
 ## 💼 Experience
 
 **Cloud Support Engineer Intern**, Bearstack, Srinagar (Dec 2025 to May 2026)
