@@ -8,7 +8,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mir-hashim-60a123311"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Mir%20Hashim-0A66C2?logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/mir-hashim-60a123311"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Mir%20Hashim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://d1kug8wsb5v8mn.cloudfront.net"><img alt="Resume website" src="https://img.shields.io/badge/Live-Resume%20Website-2ea44f?style=for-the-badge"></a>
+</p>
+
+<p align="center">
   <img alt="AWS Solutions Architect Associate" src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900">
   <img alt="AWS Cloud Practitioner" src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900">
   <img alt="AWS AI Practitioner" src="https://img.shields.io/badge/AWS-AI%20Practitioner-FF9900">
@@ -16,13 +20,21 @@
 
 ---
 
-##  About me
+## 👋 About me
 
 I'm a **Computer Science graduate** (B.Tech, 2025), focused on **AWS**. I hold the **AWS Certified Solutions Architect - Associate**, **Cloud Practitioner** and **AI Practitioner** certifications, and I learn best by **building**.
 
 I did a **6-month internship** as a **Cloud Support Engineer** at Bearstack, Srinagar. Since then I have built three AWS projects: a **three-tier app** (Credit Book), a **serverless API in Terraform** with CI and keyless deploys, and a **serverless resume website**, also in Terraform.
 
-I care about **security**, keeping **cloud costs** under control, and **clear documentation**.
+## ⚡ At a glance
+
+| | |
+|---|---|
+| 🔐 **Security first** | Private databases, no SSH, no stored access keys (**OIDC**), **least-privilege IAM** |
+| 💰 **Cost-aware** | Serverless designs that cost close to **$0** a month, and a cost breakdown for every project |
+| 🧱 **Infrastructure as code** | Everything in **Terraform**, with **remote state** in S3 |
+| 🔁 **Automation** | **GitHub Actions** checks every push, and deploys log in to AWS without passwords |
+| 📝 **Documented** | Architecture diagrams, README files and logs of real problems and fixes |
 
 ## 🛠️ Tech stack
 
@@ -95,12 +107,25 @@ flowchart LR
 My resume as a website: a **private S3 bucket** served through **CloudFront** (Origin Access Control), plus a **visitor counter** on API Gateway, Lambda and DynamoDB. **All Terraform**, with a **CI check** on every push.
 
 ```mermaid
-flowchart LR
-  V[Visitor] --> CF[CloudFront]
-  CF --> S3[(S3 private bucket)]
-  V --> API[API Gateway]
-  API --> L[Lambda Python]
-  L --> D[(DynamoDB counter)]
+sequenceDiagram
+  actor V as Visitor
+  participant CF as CloudFront
+  participant S3 as S3 bucket
+  participant API as API Gateway
+  participant L as Lambda
+  participant D as DynamoDB
+
+  V->>CF: Open the website
+  CF->>S3: Get index.html
+  S3-->>CF: The page
+  CF-->>V: Page over HTTPS
+
+  V->>API: GET /count
+  API->>L: Run the function
+  L->>D: Add 1 to the counter
+  D-->>L: New number
+  L-->>API: Count
+  API-->>V: Show Visitors number
 ```
 
 ---
@@ -111,7 +136,7 @@ flowchart LR
 
 ## 🎓 Education
 
-**B.Tech, Computer Science**, Islamic University of Science & Technology, Awantipora (2021 to 2025)
+**B.Tech, Computer Science**, Islamic University of Science & Technology, Pulwama (2021 to 2025)
 
 ## 📜 Certifications
 
@@ -128,4 +153,8 @@ flowchart LR
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/mir-hashim-60a123311) · [Credit Book](https://github.com/MirMohammadHashim/credit-book) · [Resume website](https://d1kug8wsb5v8mn.cloudfront.net)
+<p>
+  <a href="https://www.linkedin.com/in/mir-hashim-60a123311"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+</p>
+
+I'm open to **cloud engineer** and **cloud support** roles. Feel free to reach out on LinkedIn.
