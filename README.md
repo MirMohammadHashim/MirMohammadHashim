@@ -155,6 +155,8 @@ sequenceDiagram
 
 <p>
   <a href="https://www.linkedin.com/in/mir-hashim-60a123311"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:hashmmir51@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-hashmmir51%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://wa.me/91XXXXXXXXXX"><img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-Message%20me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
 </p>
 
-I'm open to **cloud engineer** and **cloud support** roles. Feel free to reach out on LinkedIn.
+I'm open to **cloud engineer** and **cloud support** roles. Feel free to reach out on LinkedIn, email or WhatsApp.
