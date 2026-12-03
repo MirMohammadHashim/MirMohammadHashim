@@ -16,7 +16,7 @@
 
 ---
 
-## 👋 About me
+##  About me
 
 I'm a **Computer Science graduate** (B.Tech, 2025), focused on **AWS**. I hold the **AWS Certified Solutions Architect - Associate**, **Cloud Practitioner** and **AI Practitioner** certifications, and I learn best by **building**.
 
