@@ -111,7 +111,7 @@ flowchart LR
 
 ## 🎓 Education
 
-**B.Tech, Computer Science**, Islamic University of Science & Technology, Pulwama (2021 to 2025)
+**B.Tech, Computer Science**, Islamic University of Science & Technology, Awantipora (2021 to 2025)
 
 ## 📜 Certifications
 
